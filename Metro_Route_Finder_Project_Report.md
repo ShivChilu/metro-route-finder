@@ -277,29 +277,29 @@ The SVG-based metro map provides advanced interactive capabilities:
 
 ### 5.1 **Application Launch and Initial Interface**
 
-![Metro Route Finder - Initial State](screenshot-placeholder-1.png)
+### 5.1 **Application Launch and Initial Interface**
 
 **Initial Application State Features:**
 - Clean, professional interface with gradient background design
-- Journey Planner panel with intuitive station selection dropdowns
+- Journey Planner panel with intuitive station selection dropdowns  
 - Interactive metro map displaying all 15 stations with proper spacing and labels
 - Algorithm information panel showing Dijkstra implementation details
 - Network statistics displaying system capabilities (15 stations, 21 connections)
 
-### 5.2 **Active Route Calculation and Visualization**
+The initial interface presents users with a sophisticated yet user-friendly dashboard. The left panel contains the Journey Planner with clear instructions for station selection, while the right side displays the comprehensive interactive metro network map showing all 15 stations with their geographical relationships and connection patterns.
 
-![Metro Route Finder - Route Calculation](screenshot-placeholder-2.png)
+### 5.2 **Active Route Calculation and Visualization**
 
 **Route Calculation Interface Demonstrates:**
 - Real-time route calculation from Central Square (CS) to Airport Terminal (AT)
 - Visual route highlighting on the interactive map with red path indicators
-- Journey Summary showing selected stations with clear START and END markers
+- Journey Summary showing selected stations with clear START and END markers  
 - Route metrics display showing both fastest and cheapest options
 - Ready state indicator confirming successful route computation
 
-### 5.3 **Comprehensive Route Comparison Analysis**
+When users select both source and destination stations, the application automatically calculates optimal routes using Dijkstra's algorithm. The visual feedback system provides immediate confirmation of the calculation process, with animated route highlighting on the interactive map clearly showing the computed path.
 
-![Metro Route Finder - Route Comparison](screenshot-placeholder-3.png)
+### 5.3 **Comprehensive Route Comparison Analysis**
 
 **Advanced Route Comparison Features:**
 - Side-by-side comparison of fastest vs. cheapest route options
@@ -308,16 +308,18 @@ The SVG-based metro map provides advanced interactive capabilities:
 - Performance statistics showing algorithm efficiency
 - Interactive elements allowing users to switch between route options
 
-### 5.4 **Interactive Map Features and Station Details**
+The route comparison interface provides comprehensive analysis of multiple optimization criteria. Users can clearly see the trade-offs between time-optimized and fare-optimized routes, enabling informed decision-making based on their specific preferences and constraints.
 
-![Metro Route Finder - Interactive Features](screenshot-placeholder-4.png)
+### 5.4 **Interactive Map Features and Station Details**
 
 **Interactive Map Capabilities:**
 - Hover tooltips displaying comprehensive station information
-- Real-time connection details with distance and fare information
+- Real-time connection details with distance and fare information  
 - Color-coded route paths distinguishing between different optimization criteria
 - Station selection indicators with clear visual feedback
 - Legend system explaining route visualization color schemes
+
+The interactive map serves as the central visualization component, providing users with intuitive access to detailed network information. Hovering over stations reveals comprehensive details including connections, distances, and contextual information, while the color-coded legend system ensures users can easily interpret the visual route information.
 
 ---
 
