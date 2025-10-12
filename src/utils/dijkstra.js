@@ -1,4 +1,3 @@
-// Dijkstra's Algorithm Implementation for Metro Route Finding
 
 class PriorityQueue {
   constructor() {
